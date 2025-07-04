@@ -31,3 +31,13 @@ export const BannerPattern = (props: SVGProps<SVGSVGElement>) => (
     <path d="M170 48L220 -1.90735e-06" stroke="#3DD98C" strokeWidth="2"/>
   </svg>
 );
+
+// Add these alongside the existing OkraLogo and BannerPattern
+import { Twitter, Linkedin, Github, MessageSquare, type LucideProps } from "lucide-react";
+
+export const SocialIcons = {
+  Twitter: (props: LucideProps) => <Twitter {...props} />,
+  LinkedIn: (props: LucideProps) => <Linkedin {...props} />,
+  GitHub: (props: LucideProps) => <Github {...props} />,
+  Slack: (props: LucideProps) => <MessageSquare {...props} />, // Using MessageSquare as a proxy for Slack
+};
