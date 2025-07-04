@@ -6,6 +6,19 @@ export type NavLink =
     }
   | {
       title: string;
-      sublinks: string[];
+      sublinks: {
+        title: string;
+        url: string;
+        icon: string;
+      }[];
       href?: never;
     };
+
+
+// Define shape for trusted by image
+export type LogoData = {
+  src: string;
+  alt: string;
+  width?: number;
+  height?: number;
+};
