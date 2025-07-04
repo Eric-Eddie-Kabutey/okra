@@ -1,9 +1,10 @@
 import { useEffect, useState } from "react";
+
 import Link from "next/link";
+import Image from "next/image";
 
 import { Menu, X } from "lucide-react";
 import { Button } from "../ui/button";
-import { OkraLogo } from "../ui/icons";
 
 import MobileDropdownMenu from "./MobileDropdownMenu";
 import DesktopNav from "./DesktopNav";
@@ -28,8 +29,14 @@ export default function MainNavigation() {
                   <div>
                       <Link
                           href="/" className="flex-shrink-0"
-                          onClick={() => isMenuOpen && setIsMenuOpen(false)}>
-                        <OkraLogo />
+                          onClick={() => isMenuOpen && setIsMenuOpen(false)}>                          
+                          <Image
+                              src="/assets/logo/logo.svg"
+                              alt="Okra Logo"
+                              width={32}
+                              height={32}
+                              className="h-8 w-auto"
+                          />
                       </Link>
                   </div>
                     
