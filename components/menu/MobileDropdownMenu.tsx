@@ -14,7 +14,7 @@ export default function MobileDropdownMenu({ onClose }: { onClose: () => void })
     // - `left-0 w-full`: Spans the full width.
     // - `h-[calc(100vh-5rem)]`: Fills the REMAINING viewport height. 5rem = h-20.
     // - `z-40`: Sits just below the header's z-index (50).
-    <div className="fixed top-30 left-0 w-full h-[calc(100vh-5rem)] bg-white z-40 animate-in slide-in-from-top-2 duration-300">
+    <div className="fixed top-25 left-0 w-full h-[calc(100vh-8rem)] bg-white z-40 animate-in slide-in-from-top-2 duration-300 outline">
       <div className="flex flex-col h-full">
         {/* Scrollable area for the accordion links */}
         <div className="flex-grow overflow-y-auto p-6">          
@@ -28,9 +28,9 @@ export default function MobileDropdownMenu({ onClose }: { onClose: () => void })
                   <AccordionContent>
                     <ul className="pl-4 pt-2 space-y-4">
                       {link.sublinks.map((sublink) => (
-                        <li key={sublink}>
-                          <Link href="#" className="text-gray-600 hover:text-gray-900" onClick={onClose}>
-                            {sublink}
+                        <li key={sublink.title}>
+                          <Link href={sublink.url} className="text-gray-600 hover:text-gray-900" onClick={onClose}>
+                            {sublink.title}
                           </Link>
                         </li>
                       ))}
