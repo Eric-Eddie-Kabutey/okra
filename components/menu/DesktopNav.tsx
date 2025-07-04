@@ -19,7 +19,7 @@ export default function DesktopNav() {
                 <NavigationMenuContent>
                   <ul className="grid w-[400px] gap-3 p-4 md:w-[200px] lg:w-[300px]">
                     {link.sublinks.map((sublink) => (
-                      <ListItem key={sublink} href="#" title={sublink} />
+                      <ListItem key={sublink.title} href={sublink.url} title={sublink.title} />
                     ))}
                   </ul>
                 </NavigationMenuContent>
