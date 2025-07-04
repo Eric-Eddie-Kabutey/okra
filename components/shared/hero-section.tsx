@@ -55,9 +55,9 @@ export function HeroSection({
   const phoneY = useTransform(scrollYProgress, [0, 1], [0, 50]);
   
   return (
-    <section ref={heroRef} className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+    <section ref={heroRef} className="container max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       {/* 1. Main Content Section */}
-      <div className="flex flex-col lg:flex-row items-start md:items-center gap-12 lg:gap-8 pt-32">
+      <div className="flex flex-col lg:flex-row items-start md:items-center gap-12 lg:gap-8 pt-32 md:pt-8">
         {/* 🔹 Text Area */}
         <div className="lg:w-1/2 text-start lg:text-left">
           <h1 className="text-4xl md:text-2em font-bold text-okra-gray lg:text-gray-800 leading-tighter-custom tracking-tight-custom">
