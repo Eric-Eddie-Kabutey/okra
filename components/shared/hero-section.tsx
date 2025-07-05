@@ -57,13 +57,13 @@ export function HeroSection({
   return (
     <section ref={heroRef} className="container max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       {/* 1. Main Content Section */}
-      <div className="flex flex-col lg:flex-row items-start md:items-center gap-12 lg:gap-8 pt-32 md:pt-8">
+      <div className="flex flex-col lg:flex-row items-start md:items-center gap-12 lg:gap-8 pt-40 md:pt-8">
         {/* 🔹 Text Area */}
-        <div className="lg:w-1/2 text-start lg:text-left">
-          <h1 className="text-4xl md:text-2em font-bold text-okra-gray lg:text-gray-800 leading-tighter-custom tracking-tight-custom">
+        <div className="lg:w-1/2 text-start lg:text-left flex flex-col gap-4">
+          <h1 className="text-4xl md:text-[2em] font-bold text-okra-gray lg:text-gray-800 leading-tighter-custom tracking-tight-custom">
             {title}
           </h1>
-          <p className="mt-4 max-w-xl mx-auto lg:mx-0 text-lg md:text-xl text-gray-600 leading-normal-custom tracking-tight-custom">
+          <p className="mt-4 max-w-lg mx-auto lg:mx-0 text-lg md:text-lg text-gray-600 leading-normal-custom tracking-tight-custom">
             {description}
           </p>
           <div className="mt-8">
@@ -82,26 +82,28 @@ export function HeroSection({
               alt="Financial data overview"
               width={800}
               height={600}
-              className="rounded-lg shadow-2xl"
+              className="rounded-lg"
               priority
             />
 
             {/* Absolutely positioned overlay items with parallax */}
             <motion.div
-              className="absolute top-1/2 -translate-y-1/2 left-16 w-1/3"
+              className="absolute top-1/2 -translate-y-1/2 left-[-35px] bottom-12 w-1/3"
               style={{ y: phoneY }} // Apply parallax
             >
               <Image
                 src={phoneImageUrl}
                 alt="Mobile app interface"
-                width={300}
-                height={600}
-                className="rounded-2xl shadow-xl"
+                width={800}
+                height={700}
+                className="rounded-2xl s"
               />
             </motion.div>
             
             {/* Parallax Bubbles */}
-            <MotionBubble className="w-32 h-32 bottom-8 right-1/4" yRange={[0, -40]} />
+            <MotionBubble className="w-22 h-22 bottom-8 right-1/4" yRange={[0, -10]} />
+            <MotionBubble className="w-10 h-10 top-45 left-1/4" yRange={[ 0, -10]} />
+
             <MotionBubble className="w-20 h-20 top-8 left-1/4" yRange={[0, 60]} />
           </div>
         </div>
