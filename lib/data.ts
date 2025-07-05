@@ -1,4 +1,4 @@
-import { NavLink, LogoData } from "./types";
+import { NavLink, LogoData, CoreProduct, UseCase } from "./types";
 
 
 export const navLinks: NavLink[] = [  
@@ -244,4 +244,108 @@ export const trustedByIcons: LogoData[] = [
     width: 100,
     height: 40,
   }
+];
+
+export const CORE_PRODUCTS: CoreProduct[] = [
+  {
+    id: "identity",
+    name: "Identity",
+    tagline: "Speed up your onboarding",
+    description: "Reliably sign up your prospects with their KYC profile from any financial institution in seconds.",
+    cta: { text: "Learn more", url: "#" },
+    worksWith: "Companies building with Payments",
+    logos: [
+      { alt: "Chaka", src: "/assets/icons/trusted-by/chaka.svg", width: 80, height: 24 },
+      { alt: "Glover", src: "/assets/icons/trusted-by/glover.svg", width: 80, height: 24 },
+      { alt: "Palm-credit", src: "/assets/icons/trusted-by/palm-credit.svg", width: 80, height: 24 },
+    ],
+    image: { src: "/assets/image/explore-products/home-identity-shot.svg", width: 500, height: 100 },
+    bgSVG: { src: "/assets/image/explore-products/home-products-pattern.svg", alt: "SVG background" },
+  },
+  {
+    id: "income",
+    name: "Income",
+    tagline: "Supercharge financial management",
+    description: "Design personal financial management experiences with consolidated data.",
+    cta: { text: "Learn more", url: "#" },
+    worksWith: "Companies building with Payments",
+    logos: [
+      { alt: "Chaka", src: "/assets/icons/trusted-by/chaka.svg", width: 80, height: 24 },
+      { alt: "Glover", src: "/assets/icons/trusted-by/glover.svg", width: 80, height: 24 },
+      { alt: "Palm-credit", src: "/assets/icons/trusted-by/palm-credit.svg", width: 80, height: 24 },
+    ],
+    image: { src: "/assets/image/explore-products/home-identity-shot.svg", width: 500, height: 100 },
+    bgSVG: { src: "/assets/image/explore-products/home-products-pattern.svg", alt: "SVG background" },
+  },
+  // ... Add objects for Payments, Balance, Transactions, Authentication
+  // using the content from the images provided.
+  {
+    id: "payments",
+    name: "Payments",
+    tagline: "Collect bank payments efficiently",
+    description: "Collect one-time and recurring payments from your customers via USSD and internet banking.",
+    cta: { text: "Learn more", url: "#" },
+    worksWith: "Companies building with Payments",
+    logos: [
+        { alt: "Interswitch", src: "/logos/interswitch.svg", width: 130, height: 24 },
+        { alt: "d.local", src: "/logos/d-local.svg", width: 90, height: 24 },
+        { alt: "Foodcourt", src: "/logos/foodcourt.svg", width: 110, height: 24 },
+    ],
+    image: { src: "/product-payments.png", width: 600, height: 400 },
+    bgSVG: { src: "/assets/image/explore-products/home-products-pattern.svg", alt: "SVG background" },
+  },
+];
+
+export const USE_CASES: UseCase[] = [
+  {
+    id: 'lending',
+    iconSrc: '/assets/icons/business/lending./svg',
+    category: 'Lending',
+    title: 'Give out loans confidently',
+    description: 'Match customers with sustainable loans in real-time, and lower your default rates.',
+    href: '/use-cases/lending',
+  },
+  {
+    id: 'digital-banks',
+    iconSrc: '/assets/icons/business/digital-/banks.svg',
+    category: 'Digital Banks',
+    title: 'Access crucial building blocks',
+    description: 'Go to market faster with preset features needed to set up your digital bank.',
+    href: '/use-cases/digital-banks',
+  },
+  {
+    id: 'personal-finance',
+    iconSrc: '/assets/icons/business/personal/-finance.svg',
+    category: 'Personal Finance',
+    title: 'Design personalised experiences',
+    description: 'Build tailored finance management experiences for each user with their financial information.',
+    href: '/use-cases/personal-finance',
+  },
+  {
+    id: 'remittance',
+    iconSrc: '/assets/icons/business/remittan/ce.svg',
+    category: 'Remittance',
+    title: 'Make payments with ease',
+    description: 'Leverage bank-to-bank payments to boost conversions and increase your revenue.',
+    href: '/use-cases/remittance',
+  },
+  {
+    id: 'business-finance',
+    iconSrc: '/assets/icons/business/business/-finance.svg',
+    category: 'Business Finance',
+    title: 'Plan for the future',
+    description: 'Use real-time data insights to make budgeting and future planning decisions.',
+    href: '/use-cases/business-finance',
+  },
+];
+
+export const BANK_LOGOS: Omit<LogoData, 'width' | 'height'>[] = [
+  { alt: "First Bank", src: "/logos/firstbank.svg" },
+  { alt: "UBA", src: "/logos/uba.svg" },
+  { alt: "GTBank", src: "/logos/gtbank.svg" },
+  { alt: "Absa", src: "/logos/absa.svg" },
+  { alt: "Zenith Bank", src: "/logos/zenith.svg" },
+  { alt: "Access Bank", src: "/logos/access.svg" },
+  { alt: "Stanbic IBTC", src: "/logos/stanbic.svg" },
+  { alt: "Standard Chartered", src: "/logos/standard-chartered.svg" },
 ];
