@@ -25,6 +25,16 @@ const config = {
       letterSpacing: {
         'tight-custom': '-0.01em',
       },
+      keyframes: {
+        gradientShift: {
+          '0%, 100%': { backgroundPosition: '0% 50%' },
+          '50%': { backgroundPosition: '100% 50%' },
+        },
+      },
+      animation: {
+        'gradient-shift': 'gradientShift 8s ease infinite',
+      },
+
     },
   },
   // ...
