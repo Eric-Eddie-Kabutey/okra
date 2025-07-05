@@ -22,3 +22,38 @@ export type LogoData = {
   width?: number;
   height?: number;
 };
+
+// types/product.ts
+
+export type CoreProduct = {
+  id: string;
+  name: string;
+  tagline: string;
+  description: string;
+  cta: {
+    text: string;
+    url: string;
+  };
+  worksWith: string;
+  logos: LogoData[];
+  image: {
+    src: string;
+    width: number;
+    height: number;
+  };
+  // The decorative shape behind the image
+  bgSVG: {
+    src: string;
+    alt: string;
+  };
+};
+
+// types/use-case.ts
+export type UseCase = {
+  id: string;
+  iconSrc: string;
+  category: string;
+  title: string;
+  description: string;
+  href: string;
+};
