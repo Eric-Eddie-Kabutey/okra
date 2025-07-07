@@ -48,7 +48,7 @@ const FloatingLogo = ({
         alt={`${logo.alt} logo`}
         width={size * 0.6} // Make the logo slightly smaller than its container
         height={size * 0.6}
-        className="object-contain"
+        className="object-contain w-full h-full"
       />
     </motion.div>
   );
