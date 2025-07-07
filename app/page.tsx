@@ -1,8 +1,8 @@
-import { ApiConnect } from "@/components/api-connect";
+
 import { ApiCoverage } from "@/components/api-coverage";
 import { BuildFaster } from "@/components/build-faster";
+import { CoreProducts } from "@/components/core-product";
 import { Cta } from "@/components/cta";
-import { ExploreProductsSection } from "@/components/explore-products-section";
 import { HowOkraPowersBusiness } from "@/components/how-okra-powers-business";
 import { HeroSection } from "@/components/shared/hero-section";
 import { trustedByIcons } from "@/lib/data";
@@ -24,12 +24,12 @@ export default function Home() {
         phoneImageUrl="/assets/image/hero/dlocal-widget.svg"
         trustedLogos={trustedByIcons}
       />
-
-      <ExploreProductsSection /> 
+      
+      <CoreProducts />
 
       <HowOkraPowersBusiness />
 
-      <ApiConnect />
+      {/* <ApiConnect /> */}
 
       <ApiCoverage />
 
