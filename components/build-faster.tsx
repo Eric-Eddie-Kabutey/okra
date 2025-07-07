@@ -5,7 +5,8 @@ import { AnimatedStat } from './animated-stat';
 
 export function BuildFaster() {
   return (
-    <section className="relative bg-[#222c3b] text-white py-24 overflow-hidden">
+    <section className="relative bg-[#222c3b] text-white">
+      <div className="container max-w-[1100px] mx-auto py-14 px-4 md:px-8">
       {/* Decorative SVGs */}
       <div aria-hidden="true" className="absolute top-0 left-0 -translate-x-1/4 -translate-y-1/4 opacity-10">
         <BannerPattern className="w-[500px] h-auto" />
@@ -44,7 +45,8 @@ export function BuildFaster() {
           </div>
         </div>
         <hr className='w-full h-3 border-white/10 mb-14' />
-      </div>
+        </div>
+        </div>
     </section>
   );
 }

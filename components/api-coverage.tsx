@@ -70,7 +70,7 @@ export function ApiCoverage() {
 
   return (
     <section className="bg-gray-50 py-24 overflow-hidden">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="container max-w-[1140px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           
           {/* 1. Text Area */}

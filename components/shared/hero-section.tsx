@@ -55,7 +55,7 @@ export function HeroSection({
   const phoneY = useTransform(scrollYProgress, [0, 1], [0, 50]);
   
   return (
-    <section ref={heroRef} className="container max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+    <section ref={heroRef} className="container max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       {/* 1. Main Content Section */}
       <div className="flex flex-col lg:flex-row items-start md:items-center gap-12 lg:gap-8 pt-40 md:pt-14">
         {/* 🔹 Text Area */}
@@ -74,7 +74,7 @@ export function HeroSection({
         </div>
 
         {/* 🔹 Image Area (Hidden on mobile/tablet) */}
-        <div className="hidden lg:block lg:w-3/4  md:-mr-38">
+        <div className="hidden lg:block lg:w-3/4  md:-mr-25">
           <div className="relative">
             {/* Main showcase image */}
             <Image

@@ -41,3 +41,12 @@ export const SocialIcons = {
   GitHub: (props: LucideProps) => <Github {...props} />,
   Slack: (props: LucideProps) => <MessageSquare {...props} />, // Using MessageSquare as a proxy for Slack
 };
+
+export const DecorativeProductShape = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg width="100" height="180" viewBox="0 0 100 180" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
+    <rect width="100" height="180" rx="24" fill="#FBBF24" />
+    <path d="M20 60L80 60" stroke="#F59E0B" strokeWidth="4" strokeLinecap="round" />
+    <path d="M30 90L70 90" stroke="#F59E0B" strokeWidth="4" strokeLinecap="round" />
+    <path d="M20 120L80 120" stroke="#F59E0B" strokeWidth="4" strokeLinecap="round" />
+  </svg>
+);
