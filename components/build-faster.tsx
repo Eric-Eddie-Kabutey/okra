@@ -5,7 +5,7 @@ import { AnimatedStat } from './animated-stat';
 
 export function BuildFaster() {
   return (
-    <section className="relative bg-[#212429] text-white py-24 overflow-hidden">
+    <section className="relative bg-[#222c3b] text-white py-24 overflow-hidden">
       {/* Decorative SVGs */}
       <div aria-hidden="true" className="absolute top-0 left-0 -translate-x-1/4 -translate-y-1/4 opacity-10">
         <BannerPattern className="w-[500px] h-auto" />
@@ -25,8 +25,10 @@ export function BuildFaster() {
           Build. Easier. Faster
         </h2>
         
+        {/* separator */}
+        <hr className='w-full h-3 border-white/10 mt-14' />
         {/* Stats Grid */}
-        <div className="mt-16 pt-10 border-t border-white/10">
+        <div className="my-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {STATS_DATA.map((stat) => (
               <div key={stat.id}>
@@ -36,11 +38,12 @@ export function BuildFaster() {
                   suffix={stat.suffix}
                   className="block text-4xl md:text-5xl font-bold"
                 />
-                <p className="mt-2 text-gray-400">{stat.label}</p>
+                <p className="text-gray-400 text-lg mt-2">{stat.label}</p>
               </div>
             ))}
           </div>
         </div>
+        <hr className='w-full h-3 border-white/10 mb-14' />
       </div>
     </section>
   );
