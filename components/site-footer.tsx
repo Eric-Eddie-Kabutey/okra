@@ -50,10 +50,10 @@ export function SiteFooter() {
 
           {/* 2. Main Footer Content (Sitemap) */}
           <div className="lg:flex-[3]">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-8 lg:gap-32">
               
               {/* Products Column (spans 2 cols on tablet, 1 on laptop) */}
-              <div className="sm:col-span-2 lg:col-span-1">
+              <div className="sm:col-span-1 lg:col-span-1">
                 <FooterLinkColumn category={products} />
               </div>
 
@@ -64,14 +64,15 @@ export function SiteFooter() {
               </div>
 
               {/* Company Column */}
-              <div>
+              <div className="space-y-10">
                 <FooterLinkColumn category={company} />
+                <FooterLinkColumn category={legal} />                
               </div>
 
               {/* Legal Column */}
-              <div>
+              {/* <div className='hidden md:block'>
                 <FooterLinkColumn category={legal} />
-              </div>
+              </div> */}
 
             </div>
           </div>
