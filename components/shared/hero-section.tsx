@@ -57,16 +57,16 @@ export function HeroSection({
   return (
     <section ref={heroRef} className="container max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       {/* 1. Main Content Section */}
-      <div className="flex flex-col lg:flex-row items-start md:items-center gap-12 lg:gap-8 pt-40 md:pt-8">
+      <div className="flex flex-col lg:flex-row items-start md:items-center gap-12 lg:gap-8 pt-40 md:pt-14">
         {/* 🔹 Text Area */}
-        <div className="lg:w-1/2 text-start lg:text-left flex flex-col gap-4">
-          <h1 className="text-4xl md:text-[2em] font-bold text-okra-gray lg:text-gray-800 leading-tighter-custom tracking-tight-custom">
+        <div className="lg:w-1/2 text-start lg:text-left flex flex-col gap-4 md:gap-6 lg:gap-8">
+          <h1 className="text-4xl md:text-5xl font-bold text-okra-gray lg:text-gray-800 leading-tighter-custom tracking-tight-custom">
             {title}
           </h1>
-          <p className="mt-4 max-w-lg mx-auto lg:mx-0 text-lg md:text-lg text-gray-600 leading-normal-custom tracking-tight-custom">
+          <p className=" max-w-lg mx-auto lg:mx-0 text-lg md:text-lg text-gray-600 leading-normal-custom tracking-tight-custom">
             {description}
           </p>
-          <div className="mt-8">
+          <div className="">
             <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white h-12 px-8 text-base">
               {buttonText}
             </Button>
@@ -74,13 +74,13 @@ export function HeroSection({
         </div>
 
         {/* 🔹 Image Area (Hidden on mobile/tablet) */}
-        <div className="hidden lg:block lg:w-1/2">
+        <div className="hidden lg:block lg:w-3/4  md:-mr-38">
           <div className="relative">
             {/* Main showcase image */}
             <Image
               src={mainImageUrl}
               alt="Financial data overview"
-              width={800}
+              width={1200}
               height={600}
               className="rounded-lg"
               priority
@@ -107,20 +107,10 @@ export function HeroSection({
             <MotionBubble className="w-20 h-20 top-8 left-1/4" yRange={[0, 60]} />
           </div>
         </div>
-      </div>
-
-      {/* 2. Trusted By Section */}
-      <div className="mt-24">
-        <h3 className="text-sm text-gray-500 font-medium">Trusted by:</h3>
-        <div className="mt-6 flex flex-wrap items-center justify-start gap-x-12 gap-y-8">
-          {trustedLogos.map((icon, index) => (
-          <Image key={index} src={icon.src} alt={icon.alt} width={icon.width} height={icon.height} />
-        ))}
-              </div>
+      </div>      
               
-              {/* 2. Trusted By Section */}
-      <TrustedBySection logos={trustedLogos} />
-      </div>
+      {/* 2. Trusted By Section */}
+      <TrustedBySection logos={trustedLogos} />     
     </section>
   );
 }
