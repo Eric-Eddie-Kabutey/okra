@@ -13,8 +13,9 @@ export function UseCaseCard({ useCase }: { useCase: UseCase }) {
       <Image 
         src={useCase.iconSrc} 
         alt={`${useCase.category} icon`} 
-        width={48} 
-        height={48} 
+        width={58} 
+        height={58} 
+        className='w-14 h-14 mb-4 object-contain'
       />
       <div className="mt-6">
         <span 
