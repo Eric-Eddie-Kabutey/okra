@@ -218,7 +218,7 @@ export const CoreProducts = () => {
                       </div>
 
                       {/* Card Footer Image & Decorative BG */}
-                      <div className="relative mt-8 -mb-32 sm:-mb-40 z-10">
+                      <div className="relative pt-4 mt-14 md:mt-8 outline -mb-32 sm:-mb-40 z-10">
                          {/* Decorative shape sits behind the image */}
                          <div className="absolute left-0 bottom-0 -z-10">
                             {product.bgShape}
@@ -228,7 +228,7 @@ export const CoreProducts = () => {
                                     alt={`${product.label} UI Showcase`} 
                                     width={100}
                                     height={100}
-                            className="w-full h-full md:h-84 object-cover rounded-lg shadow-xl"
+                            className="w-full h-full md:h-135 object-cover rounded-lg shadow-xl"
                          />
                       </div>
                     </div>
