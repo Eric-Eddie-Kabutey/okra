@@ -299,7 +299,7 @@ export const CORE_PRODUCTS: CoreProduct[] = [
 export const USE_CASES: UseCase[] = [
   {
     id: 'lending',
-    iconSrc: '/assets/icons/business/lending./svg',
+    iconSrc: '/assets/icons/business/lending.svg',
     category: 'Lending',
     title: 'Give out loans confidently',
     description: 'Match customers with sustainable loans in real-time, and lower your default rates.',
@@ -307,7 +307,7 @@ export const USE_CASES: UseCase[] = [
   },
   {
     id: 'digital-banks',
-    iconSrc: '/assets/icons/business/digital-/banks.svg',
+    iconSrc: '/assets/icons/business/digital-banks.svg',
     category: 'Digital Banks',
     title: 'Access crucial building blocks',
     description: 'Go to market faster with preset features needed to set up your digital bank.',
@@ -315,7 +315,7 @@ export const USE_CASES: UseCase[] = [
   },
   {
     id: 'personal-finance',
-    iconSrc: '/assets/icons/business/personal/-finance.svg',
+    iconSrc: '/assets/icons/business/personal-finance.svg',
     category: 'Personal Finance',
     title: 'Design personalised experiences',
     description: 'Build tailored finance management experiences for each user with their financial information.',
@@ -323,7 +323,7 @@ export const USE_CASES: UseCase[] = [
   },
   {
     id: 'remittance',
-    iconSrc: '/assets/icons/business/remittan/ce.svg',
+    iconSrc: '/assets/icons/business/remittance.svg',
     category: 'Remittance',
     title: 'Make payments with ease',
     description: 'Leverage bank-to-bank payments to boost conversions and increase your revenue.',
@@ -331,7 +331,7 @@ export const USE_CASES: UseCase[] = [
   },
   {
     id: 'business-finance',
-    iconSrc: '/assets/icons/business/business/-finance.svg',
+    iconSrc: '/assets/icons/business/financial-management.svg',
     category: 'Business Finance',
     title: 'Plan for the future',
     description: 'Use real-time data insights to make budgeting and future planning decisions.',
