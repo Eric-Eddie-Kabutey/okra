@@ -72,8 +72,8 @@ export function ApiConnect() {
   }, [inView, hasAnimated]);
 
   return (
-    <section ref={ref} className="bg-[#212429] text-white py-24">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <section ref={ref} className="bg-[#222c3b] text-white py-24">
+      <div className="container max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           
           {/* 1. Text Content (Hidden on mobile/tablet) */}
@@ -91,7 +91,7 @@ export function ApiConnect() {
           </div>
 
           {/* 2. Code Section */}
-          <div className="bg-[#282c34] rounded-lg p-6 shadow-2xl min-h-[380px]">
+          <div className="bg-[#344053] rounded-lg p-6 shadow-2xl min-h-[540px]">
             <SyntaxHighlighter
               language="javascript"
               style={atomDark}
