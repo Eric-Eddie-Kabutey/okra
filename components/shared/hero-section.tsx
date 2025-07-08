@@ -29,15 +29,19 @@ const MotionBubble = ({ className, yRange = [0, 0] }: { className?: string; yRan
 
 // --- Main Hero Section Component ---
 type HeroProps = {
+  iconUrl?: string;
+  tagline?: string;
   title: React.ReactNode;
   description: string;
   buttonText: string;
   mainImageUrl: string;
-  phoneImageUrl: string;
+  phoneImageUrl?: string;
   trustedLogos: LogoData[];
 };
 
 export function HeroSection({
+  iconUrl,
+  tagline,
   title,
   description,
   buttonText,
@@ -58,6 +62,11 @@ export function HeroSection({
     <section ref={heroRef} className="container max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       {/* 1. Main Content Section */}
       <div className="flex flex-col lg:flex-row items-start md:items-center gap-12 lg:gap-8 pt-40 md:pt-14">
+        {/* optional icon and tagline for hero */}
+        <div className="flex items-center gap-4">
+          <Image src={iconUrl ?? "/default-icon.png"} alt="Hero Icon" width={50} height={50} className="mr-2" />
+          <span className="text-gray-500 text-sm">{tagline}</span>
+        </div>
         {/* 🔹 Text Area */}
         <div className="lg:w-1/2 text-start lg:text-left flex flex-col gap-4 md:gap-6 lg:gap-8">
           <h1 className="text-4xl md:text-5xl font-bold text-okra-gray lg:text-gray-800 leading-tighter-custom tracking-tight-custom">
@@ -92,11 +101,11 @@ export function HeroSection({
               style={{ y: phoneY }} // Apply parallax
             >
               <Image
-                src={phoneImageUrl}
-                alt="Mobile app interface"
+                src={phoneImageUrl ?? "/default-phone.png"}
+                alt={phoneImageUrl ? "Mobile app interface" : ""}
                 width={800}
                 height={700}
-                className="rounded-2xl s"
+                className="rounded-2xl"
               />
             </motion.div>
             
