@@ -296,6 +296,7 @@ export const CORE_PRODUCTS: CoreProduct[] = [
   },
 ];
 
+// to be use for How Okra powers business section in the Home page
 export const USE_CASES: UseCase[] = [
   {
     id: 'lending',
@@ -338,6 +339,7 @@ export const USE_CASES: UseCase[] = [
     href: '/use-cases/business-finance',
   },
 ];
+
 
 export const BANK_LOGOS: Omit<LogoData, 'width' | 'height'>[] = [
   { alt: "First Bank of Nigeria", src: "/assets/icons/coverage/first-bank-circular.svg" },

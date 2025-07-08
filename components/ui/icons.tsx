@@ -50,3 +50,28 @@ export const DecorativeProductShape = (props: React.SVGProps<SVGSVGElement>) => 
     <path d="M20 120L80 120" stroke="#F59E0B" strokeWidth="4" strokeLinecap="round" />
   </svg>
 );
+
+
+// --- 1. SVG Icons (Placeholders based on the image) ---
+
+export const CalculatorIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" className="h-12 w-12 text-indigo-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1}>
+    <path strokeLinecap="round" strokeLinejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 14h.01M9 11h.01M12 11h.01M15 11h.01M5.75 3h12.5A2.75 2.75 0 0121 5.75v12.5A2.75 2.75 0 0118.25 21H5.75A2.75 2.75 0 013 18.25V5.75A2.75 2.75 0 015.75 3z" />
+  </svg>
+);
+
+export const LendingIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" className="h-12 w-12 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1}>
+    <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+    <circle cx="15.5" cy="15.5" r="2.5" fill="#a7f3d0" stroke="#10b981" strokeWidth={1.5} />
+  </svg>
+);
+
+export const BusinessIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" className="h-12 w-12 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+    <path strokeLinecap="round" strokeLinejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+    <path strokeLinecap="round" strokeLinejoin="round" d="M7 20v-5" fill="#a7f3d0" />
+    <path strokeLinecap="round" strokeLinejoin="round" d="M10 20v-8" fill="#a7f3d0" />
+    <path strokeLinecap="round" strokeLinejoin="round" d="M13 20v-11" fill="#a7f3d0" />
+  </svg>
+);

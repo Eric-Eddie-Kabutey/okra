@@ -53,7 +53,7 @@ const ProductCard = ({ product }: { product: CoreProduct }) => (
         </div>
       </div>
       
-      <div className="relative overflow-hidden flex flex-col justify-center items-center z-5 h-[156px] outline">
+      <div className="relative overflow-hidden flex flex-col justify-center items-center z-5 h-[156px]">
         {/* <CardShape type={product.shape.type} /> */}
             <Image 
               src={product.image.src} 
@@ -92,7 +92,7 @@ export function ExploreProductsSection() {
   }, [emblaApi]);
 
   return (
-    <section className="container mx-auto px-4 py-8 bg-white">
+    <section className="container max-w-[1000px] mx-auto px-4 py-8">
       <div className="flex flex-col lg:flex-row gap-8">
         {/* 1. Text Area / Navigation */}
         <div className="lg:w-1/3">
@@ -113,12 +113,20 @@ export function ExploreProductsSection() {
                   "w-2.5 h-2.5 rounded-full border-2 transition-all",
                   selectedIndex === index ? "bg-green-500 border-green-500" : "bg-gray-300 border-gray-300"
                 )}></div>
-                <span className={cn(
+                <input type="radio" name="product" id={`product-${index}`} className={cn(
+                  "w-4 h-4 rounded-full border-2 transition-all",
+                  selectedIndex === index ? "accent-green-500 border-green-500" : "bg-gray-300 border-gray-300 ", selectedIndex === index ? "cursor-not-allowed" : "cursor-pointer"
+                )} />
+                <label htmlFor={`product-${index}`} className={cn(
+                  "text-lg font-medium cursor-pointer",
+                  selectedIndex === index ? "text-gray-900" : "text-gray-500", selectedIndex === index ? "cursor-not-allowed" : "cursor-pointer"
+                )}>{product.name}</label>
+                {/* <span className={cn(
                   "text-lg font-medium",
                   selectedIndex === index ? "text-gray-900" : "text-gray-500"
                 )}>
                   {product.name}
-                </span>
+                </span> */}
               </button>
             ))}
           </nav>
