@@ -1,5 +1,7 @@
 "use client"
 import React from 'react';
+import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
+import { atomDark } from 'react-syntax-highlighter/dist/esm/styles/prism';
 import { ScrollArea, ScrollBar } from '@/components/ui/scroll-area'; // Adjust path if needed
 
 
@@ -58,11 +60,13 @@ export const ApiConnect = ({
           {/* 2. Code Section (Right) */}
           <div className="lg:w-1/2 w-full">
             <ScrollArea className="h-122 w-full bg-slate-900/70 border border-slate-700 rounded-lg shadow-2xl">
-              <pre className="p-6 text-sm">
-                <code className="font-mono text-slate-300">
+              {/* <pre className="p-6 text-sm">
+                </pre> */}
+                {/* <code className="font-mono text-slate-300">
+                </code> */}
+                  <SyntaxHighlighter language="javascript" style={atomDark}>                
                   {code}
-                </code>
-              </pre>
+                  </SyntaxHighlighter>
               <ScrollBar orientation="vertical" />
               <ScrollBar orientation="horizontal" />
             </ScrollArea>
