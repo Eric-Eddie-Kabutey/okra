@@ -8,7 +8,7 @@ type TrustedByProps = {
 
 export function TrustedBySection({ logos }: TrustedByProps) {
   return (
-    <div className="mt-10">
+    <div>
       <h3 className="text-sm text-gray-500 font-medium">Trusted by:</h3>
       <div className=" flex flex-wrap items-center justify-start gap-x-12 gap-y-8">
         {logos.map((logo) => (
@@ -16,9 +16,9 @@ export function TrustedBySection({ logos }: TrustedByProps) {
             <Image
               src={logo.src}
               alt={`${logo.alt} logo`}
-              width={logo.width}
-              height={logo.height}
-              className="object-contain w-32 h-32 md:w-27 md:h-27 lg:w-32 lg:h-32"
+              width={logo.width || 50}
+              height={logo.height || 50}
+              className="object-contain w-18 h-18 md:w-27 md:h-24 lg:w-28 lg:h-28"
             />
           </div>
         ))}
