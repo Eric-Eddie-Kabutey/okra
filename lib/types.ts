@@ -53,7 +53,7 @@ export type UseCase = {
   id: string;
   iconSrc: string;
   category: string;
-  title: string;
+  title: React.ReactNode | string;
   description: string;
   href: string;
 };
