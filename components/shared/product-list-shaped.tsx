@@ -24,13 +24,13 @@ const ProductCard = ({ iconUrl, title, description, href }: CardItem) => (
     className="group block bg-white p-8 rounded-lg shadow-sm hover:shadow-xl transition-all duration-300"
   >
         <div className="mb-4">
-            <Image
+            {iconUrl && (<Image
                 src={ iconUrl }
                 alt={title}
                 width={50}
                 height={50}
                 className='w-8 h-8 md:w-12 md:h-12'
-            />
+            />)}
     </div>
     <h3 className="text-lg font-bold text-slate-800 mb-2">
         <span className="relative inline-block">
