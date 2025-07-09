@@ -1,3 +1,4 @@
+import { cn } from '@/lib/utils';
 import { CardItem } from '@/types/use-case';
 import Image from 'next/image';
 import React from 'react';
@@ -10,7 +11,11 @@ import React from 'react';
 type UseCasesSectionProps = {
   tagline?: string;
   heading?: string;
+  description?: string;
   cards: CardItem[];
+  // Prop to control desktop columns, with a default of 3.
+  desktopCols?: 2 | 3 | 4; 
+  bgColor?: string;
 };
 
 
@@ -50,7 +55,7 @@ const AnimatedLink = ({ href, children }: { href: string; children: React.ReactN
 const FeatureCard = ({ iconUrl, title, description, href }: CardItem) => (
   <div className="flex flex-col items-start">
     <div className="mb-4 text-start">
-      <Image src={iconUrl} alt={title} width={50} height={50} className="mx-auto h-12 w-12" />
+      {iconUrl && (<Image src={iconUrl} alt={title} width={50} height={50} className="mx-auto h-12 w-12" />)}
     </div>
     <h3 className="mb-2 text-xl font-bold text-slate-800">{title}</h3>
     <p className="mb-4 text-slate-600 leading-relaxed">{description}</p>
@@ -65,43 +70,62 @@ const FeatureCard = ({ iconUrl, title, description, href }: CardItem) => (
 /**
  * The main section component that renders a header and a grid of feature cards.
  */
-export const UseCasesSection = ({ tagline, heading, cards }: UseCasesSectionProps) => {
+export const UseCasesSection = (
+  { tagline,
+    heading,
+    description,
+    cards,
+    desktopCols = 3 ,// Default to 3 columns
+    bgColor = '#fff'
+  }:
+    UseCasesSectionProps) => {
+
+   // This map is crucial. It converts the number prop to a full Tailwind class.
+  // This ensures Tailwind's JIT compiler sees the class and generates the CSS.
+  const gridColsMap = {
+    2: 'lg:grid-cols-2',
+    3: 'lg:grid-cols-3',
+    4: 'lg:grid-cols-4',
+  };
+
   return (
-    <section className="bg-white py-10 sm:py-16">
+    <section className={cn("py-10 sm:py-16", bgColor ? bgColor : "bg-white")}>
       <div className="container mx-auto max-w-5xl px-4">
         {/* Optional Header */}
         {(tagline || heading) && (
-          <div className="mb-12">
+          <div className="mb-12 flex flex-col gap-2 md:gap-4">
             {tagline && (
               <p className="text-sm font-bold uppercase tracking-wider text-emerald-600 mb-4">
                 <span className="bg-emerald-100/60 px-2 py-1 rounded">{tagline}</span>
               </p>
             )}
             {heading && (
-              <h2 className="text-2xl font-medium md:text-4xl md:font-extrabold text-slate-800">
+              <h2 className="text-2xl font-medium md:text-4xl md:font-extrabold text-slate-800 max-w-[544px]">
                 {heading}
               </h2>
+            )}
+
+            {description && (
+              <p className='text-slate-800 max-w-[544px]'>{description}</p>
             )}
           </div>
         )}
 
-        {/* Responsive Grid for Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+        {/* 
+          This is the GRID CONTAINER.
+          - Mobile: 1 column
+          - Tablet: 2 columns
+          - Laptop/Desktop: Dynamically set by the `desktopCols` prop
+        */}
+        <div className={cn(
+          'grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12',
+          gridColsMap[desktopCols] // Apply the correct desktop class from our map
+        )}>
           {cards.map((card, index) => (
             <FeatureCard key={index} {...card} />
           ))}
-        </div>
+        </div>      
       </div>
     </section>
   );
 };
-
-
-// This is how you would use the component in your app
-// export const UseCasesDemo = () => (
-//   <UseCasesSection
-//     tagline="Use Cases"
-//     heading="What can you build with Okra Authentication?"
-//     cards={cardsData}
-//   />
-// );
