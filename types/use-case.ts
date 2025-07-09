@@ -1,7 +1,7 @@
 export type CardItem = {
-  iconUrl: string;
+  iconUrl?: string;
   title: string;
   beta?: string;
   description: string;
-  href?: string;
+  href?: string;  
 };
