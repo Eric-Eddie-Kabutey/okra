@@ -205,3 +205,43 @@ export const incomeApiConnect = `
                     "v2_icon": ".. svg data ...",
                     "v2_logo": ".. svg data ...",
 };`
+
+// payments api connect
+export const paymentsApiConnect = `
+{
+    "status": "success",
+    "message": "Payment succesfully initiated!",
+    "data": {
+        "payment": {
+            "record": "xxxxxxxxxxxxxxx",
+            "amount": 10000,
+            "bank_response": null,
+            "created_at": "2020-11-30T01:26:33.526Z",
+            "credit_account": "Okra Wallet",
+            "currency": "NGN",
+            "customer": "xxxxxxxxxxxxxxx",
+            "debit_account": "xxxxxxxxxxxxxxx",
+            "email": null,
+            "env": "production",
+            "error": null,
+            "last_updated": "2020-11-30T01:26:33.526Z",
+            "link": null,
+            "meta": null,
+            "owner": "xxxxxxxxxxxxxxx",
+            "ref": "nMo4RhqE7ymBlYQ",
+            "schedule": null,
+            "source": "api",
+            "status": "initialize",
+            "id": "xxxxxxxxxxxxxxx"
+        },
+        "okra_wallet": {
+            "amount": 1000,
+            "currency": "NGN",
+            "last_updated": "2020-11-26T15:52:25.108Z",
+            "id": "xxxxxxxxxxxxxxx"
+        },
+        "callback_url": "https://api.okra.ng/v2/callback?record=xxxxxxxxxxxxxxxxx&method=PAYMENT",
+        "customer": {
+            "name": "GAVIN BELSON",
+            "id": "xxxxxxxxxxxxxxx",
+};`

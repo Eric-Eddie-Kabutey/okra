@@ -34,6 +34,7 @@ const MotionBubble = ({
 type HeroProps = {
 	iconUrl?: string
 	tagline?: string
+	beta?: string;
 	title: React.ReactNode
 	description: string
 	buttonText: string
@@ -44,6 +45,7 @@ type HeroProps = {
 export function Hero({
 	iconUrl,
 	tagline,
+	beta,
 	title,
 	description,
 	buttonText,
@@ -59,21 +61,24 @@ export function Hero({
 			<div className='container max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24  '>
 				{/* 1. Main Content Section  */}
 				<div className='flex flex-col lg:flex-row items-start  gap-12 lg:gap-8 pt-40 md:pt-14 '>
-					{/* optional icon and tagline for hero */}
 
 					{/* 🔹 Text Area */}
-					<div className='lg:w-1/2 text-start lg:text-left flex flex-col gap-6 md:gap-6 lg:gap-8'>
+					<div className='lg:w-1/2 text-start lg:text-left flex flex-col justify-center gap-6 md:gap-6 lg:gap-8'>
+					{/* icon and tagline for hero */}
 						<div className='flex items-center gap-2 md:gap-4'>
 							<Image
 								src={iconUrl ?? '/default-icon.png'}
 								alt='Hero Icon'
 								width={50}
 								height={50}
-								className='w-8 h-8'
+								className='w-6 h-6'
 							/>
-							<span className='text-gray-500 text-lg md:text-xl capitalize'>
+							<span className='text-gray-500 text-sm uppercase'>
 								{tagline}
 							</span>
+							{/* optional beta */}
+							{beta && (<span className="bg-green-400 font-semibold text-[11px] py-[2px] px-3 rounded">{beta}</span>)}
+							
 						</div>
 						<h1 className='text-4xl md:text-5xl font-bold text-okra-gray lg:text-gray-800 leading-tighter-custom tracking-tight-custom'>
 							{title}
