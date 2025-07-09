@@ -1,3 +1,4 @@
+import { cn } from '@/lib/utils';
 import { CardItem } from '@/types/use-case';
 import Image from 'next/image';
 import React from 'react';
@@ -55,8 +56,8 @@ export const ProductListingShaped = ({ tagline, title, products }: ProductGridPr
     <section className="bg-gray-50 py-16 sm:py-24">
       <div className="container mx-auto max-w-6xl px-4">
         {/* Header Area */}
-        <div className="mb-12">
-          <p className="text-sm font-bold uppercase tracking-wider text-emerald-600 mb-2">
+        <div className={cn(title.length > 2 ? "mb-12" : "mb-0")}>
+          <p  className={cn(`text-sm font-bold uppercase tracking-wider text-emerald-600"`, title.length > 0 ? "mb-2": "mb-0")}>
             <span className="bg-emerald-100/60 px-2 py-1 rounded">{tagline}</span>
           </p>
           <h2 className="text-3xl md:text-4xl font-extrabold text-slate-800 leading-tight">
