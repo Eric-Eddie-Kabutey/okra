@@ -88,3 +88,18 @@ export const CloseIcon = () => (
     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
   </svg>
 );
+
+// --- Helper Components for Animation & UI ---
+
+// Wavy background for the card header
+export const WavyBackground = () => (
+  <svg className="absolute inset-0 w-full h-full text-indigo-500/10 -z-10"
+    xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+    <defs>
+      <pattern id="wavy-lines" patternUnits="userSpaceOnUse" width="40" height="40">
+        <path d="M-10 20 Q 0 10 10 20 T 30 20" stroke="currentColor" strokeWidth="1.5" fill="none" />
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#wavy-lines)" />
+  </svg>
+);
