@@ -51,25 +51,3 @@ export const PageHero = ({
     </section>
   );
 };
-
-
-// --- 3. Demo Implementation ---
-// This shows how to use the component in an application.
-
-// export const PageHeroDemo = () => (
-//   <PageHero
-//     heading="A complete suite of financial tools"
-//     description="Our range of open finance tools helps businesses digitize and launch financial services."
-//     contactSalesHref="#contact"
-//     readDocsHref="#docs"
-//   />
-// );
-
-// Example of using it without the optional link:
-// export const PageHeroDemoSingleButton = () => (
-//     <PageHero
-//       heading="Get Started Today"
-//       description="Join thousands of businesses building the future of finance."
-//       contactSalesHref="#contact"
-//     />
-//   );
