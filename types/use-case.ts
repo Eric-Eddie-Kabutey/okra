@@ -4,4 +4,5 @@ export type CardItem = {
   beta?: string;
   description: string;
   href?: string;  
+  target?: boolean | false; // a flag to add a target icon for external page
 };
