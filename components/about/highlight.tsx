@@ -97,7 +97,7 @@ export const RecentPressSection = ({
 		<section className='bg-slate-50 py-16 sm:py-24'>
 			<div className='container mx-auto max-w-7xl'>
 				{/* block information which is option  */}
-				<div className='mb-4 px-4'>
+				<div className='mb-4 md:mb-8 px-4 max-w-5xl mx-auto'>
 					<p className='text-sm font-bold uppercase tracking-wider text-emerald-600 mb-4'>
 						<span className='bg-emerald-100/60 px-2 py-1 rounded'>
 							{tagline}
@@ -112,7 +112,7 @@ export const RecentPressSection = ({
 				</div>
 
 				{/* Header Block */}
-				<div className='flex justify-between items-center mb-8 px-4'>
+				<div className='flex justify-between items-center mb-8 px-4 md:px-0 max-w-5xl mx-auto'>
 					{sectionTitle && (
 						<h3 className='text-2xl md:text-3xl font-bold text-slate-800'>
 							{sectionTitle}
@@ -153,7 +153,7 @@ export const RecentPressSection = ({
 				</div>
 
 				{/* Carousel Area */}
-				<div className='overflow-hidden' ref={emblaRef}>
+				<div className='overflow-hidden max-w-6xl ml-auto' ref={emblaRef}>
 					<div className='flex -ml-4'>
 						{items.map((item) => (
 							// Each slide has a flexible basis and padding for the "peek" effect
