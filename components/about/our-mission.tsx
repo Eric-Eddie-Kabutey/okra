@@ -29,8 +29,8 @@ export const OurMission = ({
   
 
   return (
-    <section className="bg-slate-50 py-16 sm:py-24 relative overflow-hidden">
-      <div className="container block mx-auto max-w-7xl px-4">
+    <section className="bg-slate-50 py-14 sm:py-14 relative overflow-hidden">
+      <div className="container block mx-auto max-w-5xl px-4">
         {/* Main layout: stacks on mobile, side-by-side on desktop */}
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-24">
           

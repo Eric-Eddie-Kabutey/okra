@@ -22,8 +22,8 @@ export const WhatWeDo = ({
 }: ConnectSectionProps) => {    
 
   return (
-    <section className={cn('py-20 sm:py-28 text-white relative overflow-hidden', backgroundColor)}>
-      <div className="container mx-auto max-w-7xl px-4">
+    <section className={cn('py-20 sm:py-34 text-white relative overflow-hidden', backgroundColor)}>
+      <div className="container mx-auto max-w-5xl px-4">
         {/* Main layout: side-by-side on desktop, stacked on mobile */}
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-24">
           
@@ -41,7 +41,7 @@ export const WhatWeDo = ({
             <p className="text-sm font-semibold uppercase tracking-wider text-indigo-200 mb-4">
               {tagline}
             </p>
-            <h2 className="text-2xl md:text-5xl font-extrabold leading-tight mb-6">
+            <h2 className="text-2xl md:text-3xl font-extrabold leading-tight mb-6">
               {heading}
             </h2>
             <p className="text-indigo-100 leading-relaxed max-w-xl mx-auto lg:mx-0">
