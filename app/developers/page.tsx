@@ -1,8 +1,11 @@
 
+import { LibrariesSdkSectionDemo } from '@/components/about/library-and-sdk'
 import { HeroSection } from '@/components/shared/HeroSection'
 import { ProductCardShaded } from '@/components/shared/product-card-shaded'
+import { UseCasesSection } from '@/components/shared/use-cases'
 import { Showcase } from '@/components/show-case'
 import { featuresData } from '@/lib/data/developers/data'
+import { resources } from '@/lib/data/developers/resourse'
 
 export default function DevelopersPage() {
 	return (
@@ -43,7 +46,18 @@ export default function DevelopersPage() {
 				heading={['Build smart products for every industry', '']}
 				description="What can you build with Okra? Here's a list of use cases our APIs can help you build"
 				// data to receive as props is optional
-			/>
+      />
+      
+      {/* Libraries and SDKs */}
+      <LibrariesSdkSectionDemo /> 
+
+      {/* communities */}
+
+      <UseCasesSection
+        tagline='resources'
+        heading='We are here to help'
+        description="Find answer, help,ful tips, guides, and tutorials on how to plug and play with Okra's Unified API."
+        cards={resources} />
 		</>
 	)
 }
