@@ -1,3 +1,4 @@
+import { TeamMemberStory } from '@/types/careers';
 import { ResourcesItem } from '@/types/resource'
 import { CardItem } from '@/types/use-case'
 
@@ -101,4 +102,26 @@ export const resourcesData: ResourcesItem[] = [
         description: "Okra is committed to providing opportunities for employees to relax or de-stress at the office. We have an exciting catalogue of video games for anyone who wants to take some time away from work.",        
 	},	
 ]
+
+// team behind Okra
+export const teamStoriesData: TeamMemberStory[] = [
+	{
+		id: 1,
+		name: 'Ital Hersch',
+		role: 'Senior Software Engineer',
+		quote: "That’s an interesting one, and I can’t say for sure. However, a couple of months before my first anniversary at Reblaze, I started to compare career paths in cybersecurity and fintech. For aome reason, the thought of switching to fintech came up because, from the outside, it looked fast-paced, and I loved that. Thankfully, I was not disappointed.",
+		imageUrl: '/assets/image/careers/people-itai.png', // Placeholder
+		bgColor: 'bg-indigo-600',
+		accentColor: 'bg-yellow-400',
+	},
+	{
+		id: 2,
+		name: 'Dayo Fasan',
+		role: 'Customer Success Lead',
+		quote: "The People, the Vision, and the Culture. The people are super friendly and willing to help at every point, and averyone understands the importance of their role and how it fits into a collective in driving growth. Collaboration is super easy, and the culture makes tasking work fun and fulfilling at the same time.",
+		imageUrl: '/assets/image/careers/people-dayo.png', // Placeholder
+		bgColor: 'bg-teal-600',
+		accentColor: 'bg-yellow-400',
+	}
+];
 
