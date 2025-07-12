@@ -52,12 +52,15 @@ const AnimatedLink = ({ href, children }: { href: string; children: React.ReactN
 /**
  * A single feature card.
  */
-const FeatureCard = ({ iconUrl, title, description, href }: CardItem) => (
+const FeatureCard = ({ iconUrl, title, subtitle, description, href }: CardItem) => (
   <div className="flex flex-col items-start">
     <div className="mb-4 text-start">
       {iconUrl && (<Image src={iconUrl} alt={title} width={50} height={50} className="mx-auto h-12 w-12" />)}
     </div>
     <h3 className="mb-2 text-xl font-bold text-slate-800">{title}</h3>
+    {subtitle && (
+      <p className='text-slate-700 text-xl mb-2'>{subtitle}</p>
+    )}
     <p className="mb-4 text-slate-600 leading-relaxed">{description}</p>
     {href && (
       <div className="mt-auto">
