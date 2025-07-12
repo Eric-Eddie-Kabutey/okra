@@ -153,7 +153,8 @@ export const RecentPressSection = ({
 				</div>
 
 				{/* Carousel Area */}
-				<div className='overflow-hidden max-w-6xl ml-auto' ref={emblaRef}>
+				{/* margin-left auto allow the card to align with contents on right side but overflowing on the left side -- showing a peak of the card */}
+				<div className={cn('overflow-hidden max-w-6xl', prevBtnDisabled ? "ml-auto" : "ml-0")} ref={emblaRef}>
 					<div className='flex -ml-4'>
 						{items.map((item) => (
 							// Each slide has a flexible basis and padding for the "peek" effect
@@ -176,6 +177,7 @@ export const RecentPressSection = ({
 											<Image
 												src={item.imageUrl}
 												alt={`${item.title} logo`}
+												// TODO: fix the fill by conditionally apply it to icons
 												fill
 												className={cn(
 													'',
