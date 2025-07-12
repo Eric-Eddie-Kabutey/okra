@@ -1,6 +1,12 @@
 import { ResourcesItem } from '@/types/resource'
 import { CardItem } from '@/types/use-case'
 
+// our values two paragraphs:
+export const valuesParagraphs = [
+  "We are building the impossible. We value a growth mindset over a fixed mindset, and encourage each other to boldly take on new approaches to solving problems for our customers.",
+  "We empower you with all the context and tools you need to get things done, and we trust you'll take it from there leaving no stone unturned in the process.",
+];
+
 // product listing
 export const careersProductList: CardItem[] = [
 	 {
