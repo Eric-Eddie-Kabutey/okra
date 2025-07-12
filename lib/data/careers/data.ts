@@ -1,4 +1,41 @@
 import { ResourcesItem } from '@/types/resource'
+import { CardItem } from '@/types/use-case'
+
+// product listing
+export const careersProductList: CardItem[] = [
+	 {
+      iconUrl: "/assets/icons/guarantors.svg",
+		title: 'Customer focused',
+	  subtitle: 'Keep our customers happy.',
+      description: 'We prioritise our efforts to make sure we are solving problems for our customers and enabling them to achieve their long term goals.',      
+    },
+    {
+      iconUrl: "/assets/icons/idea.svg",
+		title: 'Idea meritocracy',
+	  subtitle: 'The best ideas wi',
+      description: 'We think independently, critically and from first principles. We evaluate the quantity and quality of the data presented when making decisions.',      
+    },
+    {
+      iconUrl: "/assets/icons/speed.svg",
+		title: 'Speed',
+	  subtitle: 'Move fast and launch quickly.',
+      description: 'As a team, speed is one of our major weapons. We act with urgency, learn quickly and are biased towards quick decision making & execution.',
+
+	},
+	 {
+      iconUrl: "/assets/icons/quality.svg",
+		title: 'World-class execution',
+	  subtitle: 'Be a master of your craft & get it done.',     
+
+	},
+	  {
+      iconUrl: "/assets/icons/trust.svg",
+		title: 'Trust',
+	  subtitle: 'Accountability, security, & integrity.',
+      description: 'We set clear expectations, are reliable and hold ourselves accountable. Security is top of mind for us at all times.',
+
+    },
+]
 
 export const resourcesData: ResourcesItem[] = [
     {
@@ -58,3 +95,4 @@ export const resourcesData: ResourcesItem[] = [
         description: "Okra is committed to providing opportunities for employees to relax or de-stress at the office. We have an exciting catalogue of video games for anyone who wants to take some time away from work.",        
 	},	
 ]
+

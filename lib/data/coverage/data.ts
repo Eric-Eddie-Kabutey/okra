@@ -150,3 +150,4 @@ export const bankListing: Bank[] = [
 		accountSupported: ['Individual'],
 	},
 ]
+
