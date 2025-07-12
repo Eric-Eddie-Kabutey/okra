@@ -1,8 +1,12 @@
+/*
+  Card for site have different shape been the case most the type are optional
+*/
 export type CardItem = {
   iconUrl?: string;
   title: string;
+  subtitle?: string; 
   beta?: string;
-  description: string;
+  description?: string;
   href?: string;  
-  target?: boolean | false; // a flag to add a target icon for external page
+  target?: boolean | false; 
 };
