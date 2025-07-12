@@ -28,7 +28,7 @@ const PlayIcon = () => (
 );
 
 // A default decorative SVG pattern
-const DefaultSvgDecoration = () => (
+export const DefaultSvgDecoration = () => (
     <svg className="w-full h-full text-indigo-400/50" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
             <pattern id="career-hero-pattern" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -48,11 +48,10 @@ export const CareerHero = ({
   description,
   cta,
   videoUrl,
-  imageUrl,
-  svgDecoration,
+  imageUrl, 
 }: CareerHeroProps) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const SvgToShow = svgDecoration || <DefaultSvgDecoration />;
+  
 
   const handleScrollToTarget = (e: React.MouseEvent<HTMLButtonElement>) => {
     e.preventDefault();
@@ -90,8 +89,10 @@ export const CareerHero = ({
             <div className="lg:w-1/2 w-full flex justify-center">
               <div className="relative w-[300px] h-[300px] md:w-full md:h-[600px] sm:w-[400px] sm:h-[400px]">
                 {/* Purple decorative shape behind */}
-                <div className="absolute w-4/5 h-4/5 bg-indigo-400 rounded-2xl bottom-0 -right-10 hidden lg:block" />
-                <div className="absolute w-4/5 h-4/5 bottom-0 -right-10 opacity-30 hidden lg:block">{SvgToShow}</div>
+                <div className="absolute w-4/5 h-4/5 bg-indigo-400 rounded-2xl -bottom-16 -right-10" />
+                              <div className="absolute w-4/5 h-4/5 -bottom-15 right-0 z-30 outline opacity-30">
+                                  <Image src="/assets/icons/benefits-pattern.svg" alt='decorated svg' width={100} height={100} className='w-full h-full z-20' />
+                              </div>
 
                 {/* Video Trigger */}
                 <button

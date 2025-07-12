@@ -8,7 +8,7 @@ import React from 'react';
 
 // --- 2. Type Definitions ---
 
-type UseCasesSectionProps = {
+type UseCasesSectionProps = {  
   tagline?: string;
   heading?: string;
   description?: string;
@@ -92,7 +92,7 @@ export const UseCasesSection = (
   };
 
   return (
-    <section className={cn("py-10 sm:py-16", bgColor ? bgColor : "bg-white")}>
+    <section className={cn("py-10 sm:py-16", bgColor ? "bg-" : "bg-white")}>
       <div className="container mx-auto max-w-5xl px-4">
         {/* Optional Header */}
         {(tagline || heading) && (
