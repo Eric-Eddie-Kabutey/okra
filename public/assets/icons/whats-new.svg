@@ -1,0 +1,6 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M22 12.99C17.03 12.99 12.99 17.03 12.99 22C12.99 17.03 8.97 12.99 4 12.99C8.97 12.99 12.99 8.97 12.99 4C12.99 8.97 17.03 12.99 22 12.99Z" fill="#C0FC72"/>
+<path d="M21 11.99C16.03 11.99 11.99 16.03 11.99 21C11.99 16.03 7.97 11.99 3 11.99C7.97 11.99 11.99 7.97 11.99 3C11.99 7.97 16.03 11.99 21 11.99Z" stroke="#222C3B" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17 3L21 7" stroke="#222C3B" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M21 3L17 7" stroke="#222C3B" stroke-miterlimit="10" stroke-linecap="round"/>
+</svg>
