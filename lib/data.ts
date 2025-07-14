@@ -1,6 +1,6 @@
 import { NavLink, LogoData, CoreProduct, UseCase } from "./types";
 
-
+// footer nav links
 export const navLinks: NavLink[] = [  
   {
     title: "Products",
@@ -67,7 +67,7 @@ export const navLinks: NavLink[] = [
       },
       { 
         title: "Pricing", 
-        url: "/products/pricing", 
+        url: "/pricing", 
         icon: "/assets/icons/pricing.svg" 
       },
       
@@ -78,28 +78,23 @@ export const navLinks: NavLink[] = [
     sublinks: [
       { 
         title: "Lending", 
-        url: "/use-cases/lending", 
-        icon: "/assets/icons/lending.svg" 
+        url: "/use-cases/lending",         
       },
       { 
         title: "Personal finance", 
-        url: "/use-cases/personal-finance", 
-        icon: "/assets/icons/personal-finance.svg" 
+        url: "/use-cases/personal-finance",         
       },
       { 
         title: "Digital banks", 
-        url: "/use-cases/digital-banks", 
-        icon: "/assets/icons/digital-banks.svg" 
+        url: "/use-cases/digital-banks",         
       },
       { 
         title: "Remittance", 
-        url: "/use-cases/remittance", 
-        icon: "/assets/icons/remittance.svg" 
+        url: "/use-cases/remittance",         
       },
       { 
         title: "Business finance", 
-        url: "/use-cases/business-finance", 
-        icon: "/assets/icons/business-finance.svg" 
+        url: "/use-cases/business-finance",         
       },
     ],
   },
@@ -108,33 +103,28 @@ export const navLinks: NavLink[] = [
     sublinks: [
       { 
         title: "Get started", 
-        url: "/developers/get-started", 
-        icon: "/assets/icons/get-started.svg" 
+        url: "/get-started",         
       },
       { 
         title: "Developer docs", 
-        url: "/developers/developer-docs", 
-        icon: "/assets/icons/developer-docs.svg" 
+        url: "/docs",         
       },
       { 
         title: "API reference", 
-        url: "/developers/api-reference", 
-        icon: "/assets/icons/api-reference.svg" 
+        url: "/reference",         
       },
       { 
         title: "Libraries and SDKs", 
-        url: "/developers/libraries-and-sdks", 
-        icon: "/assets/icons/libraries-and-sdks.svg" 
+        url: "/references/sdks",         
       },
       { 
         title: "Developer community", 
-        url: "/developers/developer-community", 
-        icon: "/assets/icons/developer-community.svg" 
+        url: "/slack.okra.org",         
       },
       { 
         title: "API status", 
-        url: "/developers/api-status", 
-        icon: "/assets/icons/api-status.svg" 
+        url: "/status.okra.api", 
+        
       },
     ],
   },
@@ -143,28 +133,23 @@ export const navLinks: NavLink[] = [
     sublinks: [
       { 
         title: "Careers", 
-        url: "/company/careers", 
-        icon: "/assets/icons/careers.svg" 
+        url: "/company/careers",         
       },
       { 
         title: "Customers", 
-        url: "/company/customers", 
-        icon: "/assets/icons/customers.svg" 
+        url: "/company/customers",         
       },
       { 
         title: "For consumers", 
-        url: "/company/for-consumers", 
-        icon: "/assets/icons/for-consumers.svg" 
+        url: "/company/for-consumers",         
       },
       { 
         title: "Contact us", 
-        url: "/company/contact-us", 
-        icon: "/assets/icons/contact-us.svg" 
+        url: "/company/contact-us",         
       },
       { 
         title: "Blog", 
-        url: "/company/blog", 
-        icon: "/assets/icons/blog.svg" 
+        url: "/company/blog",         
       }
     ],
   },
@@ -173,33 +158,27 @@ export const navLinks: NavLink[] = [
     sublinks: [
       { 
         title: "Developer policy", 
-        url: "/legal/developer-policy", 
-        icon: "/assets/icons/developer-policy.svg" 
+        url: "/developer-policy",         
       },
       { 
         title: "Privacy policy", 
-        url: "/legal/privacy-policy", 
-        icon: "/assets/icons/privacy-policy.svg" 
+        url: "/privacy-policy",         
       },
       { 
         title: "Okra IMS", 
-        url: "/legal/okra-ims", 
-        icon: "/assets/icons/okra-ims.svg" 
+        url: "/okra-ims",         
       },      
       { 
         title: "Cookies policy", 
-        url: "/legal/cookies-policy", 
-        icon: "/assets/icons/cookies-policy.svg" 
+        url: "/cookies-policy",         
       },
       { 
         title: "End user agreement", 
-        url: "/legal/end-user-agreement", 
-        icon: "/assets/icons/end-user-agreement.svg" 
+        url: "/end-user-agreement",         
       },
       { 
         title: "End user privacy policy", 
-        url: "/legal/end-user-privacy-policy", 
-        icon: "/assets/icons/end-user-privacy-policy.svg" 
+        url: "/end-user-privacy-policy",         
       }
     ],
   }
