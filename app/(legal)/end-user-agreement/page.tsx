@@ -1,5 +1,8 @@
+import { LegalPage } from "@/components/legal/legal-page";
+import { endUserAgreementData } from "@/lib/data/legal/data";
+
 export default function EndUserAgreementPolicyPage() {
     return (<>
-        {/* hero sec */}
+        <LegalPage pageData={endUserAgreementData} />
     </>)
 }
