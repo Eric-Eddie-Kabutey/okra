@@ -9,7 +9,7 @@ export type NavLink =
       sublinks: {
         title: string;
         url: string;
-        icon: string;
+        icon?: string;
       }[];
       href?: never;
     };
