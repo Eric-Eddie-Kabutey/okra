@@ -58,43 +58,45 @@ export function Hero({
 		<section
 			ref={heroRef}
 			className=''>
-			<div className='container max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24  '>
+			<div className='container max-w-[1200px] mx-auto px-4 md:px-16 lg:px-12 pt-16 md:pt-28'>
 				{/* 1. Main Content Section  */}
-				<div className='flex flex-col lg:flex-row items-start  gap-12 lg:gap-8 pt-40 md:pt-14 '>
+				<div className='flex flex-col lg:flex-row items-start  gap-12 lg:gap-8 pt-34 md:pt-14'>
 
 					{/* 🔹 Text Area */}
 					<div className='lg:w-1/2 text-start lg:text-left flex flex-col justify-center gap-6 md:gap-6 lg:gap-8'>
-					{/* icon and tagline for hero */}
-						<div className='flex items-center gap-2 md:gap-4'>
-							<Image
-								src={iconUrl ?? '/default-icon.png'}
-								alt='Hero Icon'
-								width={50}
-								height={50}
-								className='w-6 h-6'
-							/>
-							<span className='text-gray-500 text-sm uppercase'>
-								{tagline}
-							</span>
-							{/* optional beta */}
-							{beta && (<span className="bg-green-400 font-semibold text-[11px] py-[2px] px-3 rounded">{beta}</span>)}
-							
-						</div>
-						<h1 className='text-4xl md:text-5xl font-bold text-okra-gray lg:text-gray-800 leading-tighter-custom tracking-tight-custom'>
-							{title}
-						</h1>
-						<p className=' max-w-lg mx-auto lg:mx-0 text-lg md:text-lg text-gray-600 leading-normal-custom tracking-tight-custom'>
-							{description}
-						</p>
-						<div className=''>
-							<Button
-								size='lg'
-								className='bg-green-500 hover:bg-green-600 text-white h-12 px-8 text-base'>
-								{buttonText}
-							</Button>
-                        </div>
+						{/* icon and tagline for hero */}
+						<div className='flex flex-col gap-8 max-w-[450px] lg:w-full'>
+							<div className='flex items-center gap-2 md:gap-4'>
+								<Image
+									src={iconUrl ?? '/default-icon.png'}
+									alt='Hero Icon'
+									width={100}
+									height={100}
+									className='w-7 h-7'
+								/>
+								<span className='text-gray-500 text-1xl uppercase'>
+									{tagline}
+								</span>
+								{/* optional beta */}
+								{beta && (<span className="bg-green-400 font-semibold text-[11px] py-[2px] px-3 rounded">{beta}</span>)}
+								
+							</div>
+							<h1 className='text-4xl md:text-5xl font-bold text-okra-gray lg:text-gray-800 leading-tighter-custom tracking-tight-custom'>
+								{title}
+							</h1>
+							<p className='text-lg md:text-lg text-gray-600 leading-normal-custom tracking-tight-custom'>
+								{description}
+							</p>
+							<div className='mb-8'>
+								<Button
+									size='lg'
+									className='bg-green-500 hover:bg-green-600 text-white h-12 px-8 text-base'>
+									{buttonText}
+								</Button>
+							</div>
                         {/* 2. Trusted By Section */}
 				        <TrustedBySection logos={trustedLogos} />
+						</div>
 
 					</div>
 

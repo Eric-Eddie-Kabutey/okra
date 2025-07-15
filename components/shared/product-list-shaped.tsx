@@ -23,13 +23,13 @@ const ProductCard = ({ iconUrl, title, description, href }: CardItem) => (
     // `group` is essential for triggering child animations on parent hover
     className="group block bg-white p-8 rounded-lg shadow-sm hover:shadow-xl transition-all duration-300"
   >
-        <div className="mb-4">
+        <div className="mb-6">
             {iconUrl && (<Image
                 src={ iconUrl }
                 alt={title}
-                width={50}
-                height={50}
-                className='w-8 h-8 md:w-12 md:h-12'
+                width={100}
+                height={100}
+                className='w-18 h-18 md:w-12 md:h-12'
             />)}
     </div>
     <h3 className="text-lg font-bold text-slate-800 mb-2">
@@ -51,20 +51,20 @@ const ProductCard = ({ iconUrl, title, description, href }: CardItem) => (
 /**
  * The main section component that renders a header and a grid of product cards.
  */
-export const ProductListingShaped = ({ tagline, title, products }: ProductGridProps) => {
+export const  ProductListingShaped = ({ tagline, title, products }: ProductGridProps) => {
   return (
     <section className="bg-gray-50 py-16 sm:py-24">
       <div className="container mx-auto max-w-6xl px-4">
         {/* Header Area */}
-        <div className={cn(title.length > 2 ? "mb-12" : "mb-0")}>
+        <div className={cn(title.length > 0 ? "mb-12" : "mb-0", "flex flex-col gap-6 mb-12")}>
           <p  className={cn(`text-sm font-bold uppercase tracking-wider text-emerald-600"`, title.length > 0 ? "mb-2": "mb-0")}>
             <span className="bg-emerald-100/60 px-2 py-1 rounded">{tagline}</span>
           </p>
-          <h2 className="text-3xl md:text-4xl font-extrabold text-slate-800 leading-tight">
+          <h3 className="text-2xl md:text-3xl font-bold text-slate-800 leading-tight">
             {title[0]}
             <br />
             {title[1]}
-          </h2>
+          </h3>
         </div>
 
         {/* Responsive Grid for Product Cards */}

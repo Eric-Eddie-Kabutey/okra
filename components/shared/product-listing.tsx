@@ -10,10 +10,10 @@ export function ProductListing() {
       <div className="container mx-auto max-w-[1000px] px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-start mx-auto">
-          <h2 className="text-4xl font-bold text-gray-800">
+          <h2 className="text-2xl md:text-3xl font-bold text-gray-800">
             How Okra powers businesses
           </h2>
-          <p className="mt-4 text-lg text-gray-600">
+          <p className="mt-4 text-base md:text-lg text-gray-600">
             A single API for multiple use cases across industries.
           </p>
         </div>

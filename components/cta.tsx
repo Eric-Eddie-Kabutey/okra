@@ -5,7 +5,7 @@ import { Button } from './ui/button';
 // This component creates a call-to-action section with a decorative pattern and gradient overlay
 // The pattern is a simple SVG with lines and curves, and the gradient overlay fades from solid color to transparent
 // The content includes a heading and a button, styled to stand out against the background
-const CtaPattern = () => (
+export const CtaPattern = () => (
   <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <pattern
@@ -35,7 +35,7 @@ export function Cta() {
           
           {/* Layer 1: The decorative pattern SVG, filling the container */}
           <div aria-hidden="true" className="absolute top-0 bottom-0 right-0 opacity-20 z-50">
-            <CtaPattern />
+            {/* <CtaPattern /> */}
           </div>
 
           {/* Layer 2: The gradient overlay that creates the fade effect */}

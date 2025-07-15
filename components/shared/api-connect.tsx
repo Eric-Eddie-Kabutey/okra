@@ -30,20 +30,20 @@ export const ApiConnect = ({
   return (
     <section className="bg-slate-800 text-white py-16 sm:py-24">
       <div className="container mx-auto max-w-6xl px-4">
-        <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-center">
+        <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
 
           {/* 1. Text Area (Left) */}
-          <div className="lg:w-1/2 text-center lg:text-left">
+          <div className="lg:w-1/2 text-start flex flex-col gap-4">
             {tagline && (
               <p className="text-sm font-bold uppercase tracking-wider text-emerald-400 mb-2">
                 <span className="bg-emerald-400/20 px-2 py-1 rounded">{tagline}</span>
               </p>
             )}
-            <h2 className="text-3xl md:text-4xl font-extrabold text-white mb-4">
+            <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
               {title}
-            </h2>
+            </h3>
             {description && (
-              <p className="text-slate-300 leading-relaxed max-w-md mx-auto lg:mx-0 mb-8">
+              <p className="text-slate-300 text-base md:text-lg leading-relaxed  mb-8">
                 {description}
               </p>
             )}
