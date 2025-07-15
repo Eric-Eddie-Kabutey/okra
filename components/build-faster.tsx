@@ -1,6 +1,6 @@
 // components/build-faster-section.tsx
 import { STATS_DATA } from '@/lib/data/stats-data';
-import { BannerPattern } from './ui/icons'; // Reusing the banner SVG
+// import { BannerPattern } from './ui/icons'; // Reusing the banner SVG
 import { AnimatedStat } from './animated-stat';
 
 export function BuildFaster() {
@@ -9,10 +9,10 @@ export function BuildFaster() {
       <div className="container max-w-[1100px] mx-auto py-14 px-4 md:px-8">
       {/* Decorative SVGs */}
       <div aria-hidden="true" className="absolute top-0 left-0 -translate-x-1/4 -translate-y-1/4 opacity-10">
-        <BannerPattern className="w-[500px] h-auto" />
+        {/* <BannerPattern className="w-[500px] h-auto" /> */}
       </div>
       <div aria-hidden="true" className="absolute bottom-0 right-0 translate-x-1/4 translate-y-1/4 opacity-10 transform -scale-100">
-        <BannerPattern className="w-[500px] h-auto" />
+        {/* <BannerPattern className="w-[500px] h-auto" /> */}
       </div>
       
       <div className="relative container mx-auto px-4 sm:px-6 lg:px-8 text-center">

@@ -53,15 +53,16 @@ const AnimatedLink = ({ href, children }: { href: string; children: React.ReactN
  * A single feature card.
  */
 const FeatureCard = ({ iconUrl, title, subtitle, description, href }: CardItem) => (
-  <div className="flex flex-col items-start">
-    <div className="mb-4 text-start">
+  <div className="flex flex-col items-start gap-6">
+    <div className="text-start">
       {iconUrl && (<Image src={iconUrl} alt={title} width={50} height={50} className="mx-auto h-12 w-12" />)}
     </div>
-    <h3 className="mb-2 text-xl font-bold text-slate-800">{title}</h3>
+    {/* cards subheading is relatively small */}
+    <h5 className="text-lg md:text-xl font-bold text-slate-800">{title}</h5>
     {subtitle && (
       <p className='text-slate-700 text-xl mb-2'>{subtitle}</p>
     )}
-    <p className="mb-4 text-slate-600 leading-relaxed">{description}</p>
+    <p className="text-slate-600 leading-relaxed">{description}</p>
     {href && (
       <div className="mt-auto">
         <AnimatedLink href={href}>Learn more</AnimatedLink>
@@ -96,16 +97,16 @@ export const UseCasesSection = (
       <div className="container mx-auto max-w-5xl px-4">
         {/* Optional Header */}
         {(tagline || heading) && (
-          <div className="mb-12 flex flex-col gap-2 md:gap-4">
+          <div className="mb-12 flex flex-col gap-4 md:gap-4">
             {tagline && (
               <p className="text-sm font-bold uppercase tracking-wider text-emerald-600 mb-4">
                 <span className="bg-emerald-100/60 px-2 py-1 rounded">{tagline}</span>
               </p>
             )}
             {heading && (
-              <h2 className="text-2xl font-medium md:text-4xl md:font-extrabold text-slate-800 max-w-[544px]">
+              <h3 className="text-2xl font-bold md:text-3xl text-slate-800">
                 {heading}
-              </h2>
+              </h3>
             )}
 
             {description && (

@@ -36,8 +36,7 @@ export default function IncomePage() {
                             tagline="How It Works"
                             heading={
                               <>
-                                The fastest way to verify user
-                                <br />
+                                The fastest way to verify user                                
                                 income
                               </>
                             }
@@ -63,7 +62,7 @@ export default function IncomePage() {
             {/* product list with a shaped card */}             
             <ProductListingShaped
                 tagline="Related Products"
-                title={["Extend what you can build with Okra’s", "Income API"]}
+                title={["Extend what you can build with Okra’s Income API", ""]}
                 products={transProductDetails}
               />                                    
         </>

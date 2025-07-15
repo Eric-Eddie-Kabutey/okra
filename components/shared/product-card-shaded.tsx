@@ -21,11 +21,11 @@ export function ProductCardShaded({tagline, heading, description, cardData}: Pro
                   <p  className={cn(`text-sm font-bold uppercase tracking-wider text-emerald-600"`, heading.length > 0 ? "mb-2": "mb-0")}>
                     <span className="bg-emerald-100/60 px-2 py-1 rounded">{tagline}</span>
                   </p>
-                  <h2 className="text-3xl md:text-4xl font-extrabold text-slate-800 leading-tight">
+                  <h3 className="text-2xl md:text-3xl font-bold text-slate-800 leading-tight">
                     {heading[0]}
                     <br />
                     {heading[1]}
-          </h2>
+          </h3>
           <p className="mt-4 text-lg text-gray-600">
             {description}
           </p>
