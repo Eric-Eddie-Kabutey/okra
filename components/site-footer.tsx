@@ -31,7 +31,7 @@ export function SiteFooter() {
 
   return (
     <footer className="bg-white border-t">
-      <div className="container max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div className="container max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         {/* --- Top Footer --- */}
         <div className="flex flex-col lg:flex-row gap-12">
           
