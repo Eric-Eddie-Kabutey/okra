@@ -15,7 +15,7 @@ export default function PaymentsPage() {
     return (
         <>
              <Hero                 
-                        iconUrl="/assets/icons/auth/payments/payments.svg"
+                        iconUrl="/assets/icons/payments.svg"
                 tagline="payments"
                 beta="BETA"
                         title="Collect bank payments efficiently"
@@ -23,9 +23,9 @@ export default function PaymentsPage() {
                         buttonText="Contact Sales"
                         mainImageUrl="/assets/image/auth/payments/product-payments.webp"                
                         trustedLogos={[
-                            { src: "/assets/icons/auth/payments/interswitch.svg", alt: "Interswitch icon" },
-                            { src: "/assets/icons/auth/payments/money-minutes.svg", alt: "Money-minutes Credit icon" },
-                            { src: "/assets/icons/auth/payments/lendme.svg", alt: "Lendme icon" },
+                            { src: "/assets/icons/interswitch.svg", alt: "Interswitch icon" },
+                            { src: "/assets/icons/money-minutes.svg", alt: "Money-minutes Credit icon" },
+                            { src: "/assets/icons/lendme.svg", alt: "Lendme icon" },
                             ]}
                         />
 
