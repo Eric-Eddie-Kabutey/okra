@@ -1,5 +1,5 @@
 import { FaqSectionDemo } from "@/components/pricing/faq";
-import { PricingSectionDemo } from "@/components/pricing/here";
+import { PricingSectionDemo } from "@/components/pricing/hero";
 import { ProductsPageDemo } from "@/components/pricing/product";
 
 export default function PricingPage() {
