@@ -1,5 +1,218 @@
 import { NavLink, LogoData, CoreProduct, UseCase } from "./types";
+import type { NavCategory } from '@/types/navigation'; // Make sure you have this type defined
 
+export const NAVIGATION_DATA: NavCategory[] = [
+  {
+    title: 'Products',
+    href: '/products', // Add a general link for the main category
+    links: [
+      {
+        label: 'Authentication',
+        description: 'Verify financial account credentials',
+        href: '/products/authentication',
+        icon: "/assets/icons/authentication.svg"
+      },
+      {
+        label: 'Transactions',
+        description: 'Get comprehensive transaction data',
+        href: '/products/transactions',
+        icon: "/assets/icons/transactions.svg"
+      },
+      {
+        label: 'Identity',
+        description: 'Verify customer identity',
+        href: '/products/identity',
+        icon: "/assets/icons/identity.svg"
+      },
+      {
+        label: 'Balance',
+        description: 'Get account balance information',
+        href: '/products/balance',
+        icon: "/assets/icons/balance.svg"
+      },
+      {
+        label: 'Income',
+        description: 'Verify income and employment data',
+        href: '/products/income',
+        icon: "/assets/icons/income.svg"
+      },
+      {
+        label: 'Payments',
+        description: 'Collect bank payments efficiently',
+        href: '/products/payments',
+        icon: "/assets/icons/payments.svg",
+        isBeta: true
+      },
+    ],
+    // Right-side featured content for the dropdown
+    featured: [
+        {
+            title: "Global coverage",
+            items: [
+                {
+                    label: "Bank coverage",
+                    description: "See institutions and countries supported",
+                    href: "/coverage",
+                    icon: "/assets/icons/bank-coverage.svg",
+                },
+                {
+                    label: "What's New",
+                    description: "All in one place for product updates",
+                    href: "/changelog",
+                    icon: "/assets/icons/whats-new.svg",
+                }
+            ]
+        }
+    ]
+  },
+  {
+    title: 'Use cases',
+    href: '/use-cases',
+    links: [
+        {
+        label: 'Lending',
+        description: 'Make smarter credit decision',
+        href: '/use-cases/lending',
+        icon: "/assets/icons/lending.svg"
+      },
+      {
+        label: 'Personal finance',
+        description: 'Help customers manage their finances',
+        href: '/use-cases/personal-finance',
+        icon: "/assets/icons/personal-finance.svg"
+      },
+      {
+        label: 'Remittance',
+        description: 'Make payment with ease',
+        href: '/products/remittance',
+        icon: "/assets/icons/remittance.svg"
+      },
+      {
+        label: 'Digital Banking',
+        description: 'Build a better banking experience',
+       href: '/use-cases/digital-banking',
+        icon: "/assets/icons/digital-banks.svg"
+      },
+      {
+        label: 'Business finance',
+        description: 'Plan for the feature',
+        href: '/use-cases/business-finance',
+        icon: "/assets/icons/financial-management.svg"
+      },     
+    ],
+    featured: [
+        {
+            title: "Featured customer story",
+            items: [
+              {
+                label: "Patricia",
+                description: "Discover how Patricia onboarded its customers with a 98% success rate through Okra’s Identity API.",
+                href: "#",
+                icon: "/assets/icons/patricia.svg"
+                }
+            ]
+        }
+    ]
+  },
+  {
+    title: 'Developers',
+    href: '/developers',
+    links: [
+        {
+        label: 'Get started',
+        description: 'View all developer resources',
+        href: '/developers',
+        icon: "/assets/icons/get-started.svg"
+      }, 
+      {
+        label: 'Documentation',
+        description: 'Guides to integrate Okra products',
+        href: '#',
+        icon: "/assets/icons/docs.svg",
+        isExternalLink: true,
+      }, 
+      {
+        label: 'API Reference',
+        description: 'Complete reference for the Okra API',
+        href: '#',
+        icon: "/assets/icons/api-reference.svg",
+        isExternalLink: true,
+      }, 
+      {
+        label: 'Developer community',
+        description: 'Ask questions and discussion',
+        href: '#',
+        icon: "/assets/icons/slack.svg",
+        isExternalLink: true,
+      }, 
+    ],
+    featured: [
+        {
+            title: "Resources",
+            items: [
+              {
+                label: "API status",                
+                href: "#",
+                
+                }
+            ]
+        }
+    ]
+  },
+  {
+    title: 'Company',
+    href: '#',
+    links: [
+      {
+        label: 'About us',
+        description: 'Learn more about Okra',
+        href: '/about-us',
+        icon: "/assets/icons/okra.svg"
+      },
+       {
+        label: 'Careers',
+        description: 'Find the right role for you',
+        href: '/careers',
+        icon: "/assets/icons/careers.svg"
+      },
+      {
+        label: 'Costumers',
+        description: 'See how business use Okra',
+        href: '/customers',
+        icon: "/assets/icons/customers.svg"
+      },
+       {
+        label: 'Get in touch',
+        description: 'Contact the Okra team',
+        href: '/contact-us',
+        icon: "/assets/icons/contact.svg"
+      },
+       {
+        label: 'For consumers',
+        description: 'How Okra works for end users',
+        href: '/for-consumers',
+        icon: "/assets/icons/for-consumers.svg"
+      },
+    ],
+    featured: [
+        {
+            title: "From the blog",
+            items: [
+              {
+                label: "Read all articles",                
+                href: "#",                
+                }
+            ]
+        }
+    ]
+  },
+  // A link with no dropdown
+  {
+    title: 'Pricing',
+    href: '/pricing',
+    links: [] // Empty array indicates no dropdown
+  }
+];
 // footer nav links
 export const navLinks: NavLink[] = [  
   {
