@@ -12,16 +12,16 @@ export default function BalancePage() {
     return (
         <>
              <Hero                 
-                        iconUrl="/assets/icons/balance/balance.svg"
+                        iconUrl="/assets/icons/balance.svg"
                         tagline="Balance"
                         title="Get real-time balance information"
                         description="Instantly check the account balance, so you can increase the conversion rate and make a better risk decision."
                         buttonText="Contact Sales"
                         mainImageUrl="/assets/image/balance/product-balance.webp"                
                         trustedLogos={[
-                            { src: "/assets/icons/balance/aella.svg", alt: "Aella icon" },
-                            { src: "/assets/icons/balance/carbon.svg", alt: "Carbon icon" },
-                            { src: "/assets/icons/balance/fairmoney.svg", alt: "Fairmoney icon" },
+                            { src: "/assets/icons/aella.svg", alt: "Aella icon" },
+                            { src: "/assets/icons/carbon.svg", alt: "Carbon icon" },
+                            { src: "/assets/icons/fairmoney.svg", alt: "Fairmoney icon" },
                             ]}
                         />
 
@@ -35,8 +35,7 @@ export default function BalancePage() {
                             tagline="How It Works"
                             heading={
                               <>
-                                The fastest way to get real-
-                                <br />
+                                The fastest way to get real-                                
                                 time balance information
                               </>
                             }
@@ -62,7 +61,7 @@ export default function BalancePage() {
             {/* product list with a shaped card */}
             <ProductListingShaped
                 tagline="Related Products"
-                title={["Extend what you can build with Okra's", "Authentication API"]}
+                title={["Extend what you can build with Okra's Authentication API", ""]}
                 products={relatedProductsData}
               />
         </>

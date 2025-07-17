@@ -54,13 +54,13 @@ const ProductCard = ({ iconUrl, title, description, href }: CardItem) => (
 export const  ProductListingShaped = ({ tagline, title, products }: ProductGridProps) => {
   return (
     <section className="bg-gray-50 py-16 sm:py-24">
-      <div className="container mx-auto max-w-6xl px-4">
+      <div className="container mx-auto max-w-5xl px-4">
         {/* Header Area */}
         <div className={cn(title.length > 0 ? "mb-12" : "mb-0", "flex flex-col gap-6 mb-12")}>
           <p  className={cn(`text-sm font-bold uppercase tracking-wider text-emerald-600"`, title.length > 0 ? "mb-2": "mb-0")}>
             <span className="bg-emerald-100/60 px-2 py-1 rounded">{tagline}</span>
           </p>
-          <h3 className="text-2xl md:text-3xl font-bold text-slate-800 leading-tight">
+          <h3 className="text-2xl md:text-3xl font-bold text-slate-800 leading-tight max-w-[550px]">
             {title[0]}
             <br />
             {title[1]}

@@ -18,7 +18,7 @@ export function TrustedBySection({ logos }: TrustedByProps) {
               alt={`${logo.alt} logo`}
               width={logo.width || 100}
               height={logo.height || 100}
-              className="object-contain w-26 h-26 md:w-24 md:h-24 lg:w-24 lg:h-24"
+              className="object-contain w-22 h-22 md:w-24 md:h-24 lg:w-29 lg:h-29"
             />
           </div>
         ))}

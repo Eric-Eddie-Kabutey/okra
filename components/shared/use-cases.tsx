@@ -104,7 +104,7 @@ export const UseCasesSection = (
               </p>
             )}
             {heading && (
-              <h3 className="text-2xl font-bold md:text-3xl text-slate-800">
+              <h3 className="text-2xl font-bold md:text-3xl text-slate-800 max-w-[640px] leading-10">
                 {heading}
               </h3>
             )}

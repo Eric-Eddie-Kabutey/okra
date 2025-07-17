@@ -1,61 +1,48 @@
 // lib/navigation-data.ts
 import type { NavCategory } from '@/types/navigation'
-import {
-	Fingerprint,
-	ShieldCheck,
-	CreditCard,
-	Banknote,
-	Landmark,
-	User,
-	Building,
-	Briefcase,
-	Handshake,
-	Code,
-	BookOpen,
-	MessageSquare,
-	Rss,
-} from 'lucide-react'
+
 
 export const NAV_CATEGORIES: NavCategory[] = [
 	{
-		title: 'Products',
+        title: 'Products',
+        href: "#",
 		pageLink: { title: 'See all products', href: '/products' },
 		links: [
 			{
 				label: 'Authentication',
 				href: '/products/authentication',
 				description: 'Verify financial account credentials',
-				icon: ShieldCheck,
+				icon: "/assets",
 			},
 			{
 				label: 'Identity',
 				href: '/products/identity',
 				description: 'Verify customer identity',
-				icon: Fingerprint,
+				icon: "/assets",
 			},
 			{
 				label: 'Income',
 				href: '/products/income',
 				description: 'Verify income and employment data',
-				icon: Banknote,
+				icon: "/assets",
 			},
 			{
 				label: 'Transactions',
 				href: '/products/transactions',
 				description: 'Get comprehensive transaction data',
-				icon: CreditCard,
+				icon: "/assets",
 			},
 			{
 				label: 'Balance',
 				href: '/products/balance',
 				description: 'Get account balance information',
-				icon: Landmark,
+				icon: "/assets",
 			},
 			{
 				label: 'Payments',
 				href: '/products/payments',
 				description: 'Collect bank payments efficiently',
-				icon: CreditCard,
+				icon: "/assets",
 				isBeta: true,
 			},
 		],
@@ -78,38 +65,39 @@ export const NAV_CATEGORIES: NavCategory[] = [
 		},
 	},
 	{
-		title: 'Use Cases',
+        title: 'Use Cases',
+        href: "#",
 		pageLink: { title: 'See all use-cases', href: '/use-cases' },
 		links: [
 			{
 				label: 'Lending',
 				href: '/use-cases/lending',
 				description: 'Make smarter credit decisions',
-				icon: Handshake,
+				icon: "/assets",
 			},
 			{
 				label: 'Digital Banking',
 				href: '/use-cases/digital-banking',
 				description: 'Build a better banking experience',
-				icon: Building,
+				icon: "/assets",
 			},
 			{
 				label: 'Personal Finance',
 				href: '/use-cases/personal-finance',
 				description: 'Help customers manage their finances',
-				icon: User,
+				icon: "/assets",
 			},
 			{
 				label: 'Remittance',
 				href: '/use-cases/remittance',
 				description: 'Make payment with ease',
-				icon: User,
+				icon: "/assets",
 			},
 			{
 				label: 'Business finance',
 				href: '/use-cases/business-finance',
 				description: 'Plan for the feature',
-				icon: User,
+				icon: "/assets",
 			},
 		],
     extraLinks: {
@@ -132,31 +120,32 @@ export const NAV_CATEGORIES: NavCategory[] = [
 		},
 	},
 	{
-		title: 'Developers',
+        title: 'Developers',
+        href: "#",
 		links: [
 			{
 				label: 'Get started',
 				href: '/developers',
 				description: 'View all developer resources',
-				icon: BookOpen,
+				icon: "/assets",
 			},
 			{
 				label: 'Documentation',
 				href: '#',
 				description: 'Guides to integrate Okra products',
-				icon: BookOpen,
+				icon: "/assets",
 			},
 			{
 				label: 'API Reference',
 				href: '#',
 				description: 'Complete reference for the Okra API',
-				icon: Code,
+				icon: "/assets",
 			},
 			{
 				label: 'Developer community',
 				href: '#',
 				description: 'Ask questions and discussion ',
-				icon: BookOpen,
+				icon: "/assets",
 			},
 		],
 		extraLinks: {
@@ -165,41 +154,42 @@ export const NAV_CATEGORIES: NavCategory[] = [
 		},
 	},
 	{
-		title: 'Company',
+        title: 'Company',
+        href: "#",
 		links: [
 			{
 				label: 'About Us',
 				href: '/about-us',
 				description: 'Learn more about Okra',
-				icon: Building,
+				icon: "/assets",
 			},
 			{
 				label: 'Careers',
 				href: '/careers',
 				description: 'Find the right role for you',
-				icon: Briefcase,
+				icon: "/assets",
 			},
 			{
 				label: 'Customers',
 				href: '/customers',
 				description: 'See how business use Okra',
-				icon: MessageSquare,
+				icon: "/assets",
 			},
 			{
 				label: 'Get in touch',
 				href: '/contact-us',
 				description: 'Contact the Okra team',
-				icon: Rss,
+				icon: "/assets",
 			},
 			{
 				label: 'For consumers',
 				href: '/for-consumers',
 				description: 'How Okra works for end users',
-				icon: Rss,
+				icon: "/assets",
 			},
 		],
 		extraLinks: {
-			title: 'From the blog',
+            title: 'From the blog',            
       links: [
         {
           iconUrl: '/assets/icons/blog.svg',

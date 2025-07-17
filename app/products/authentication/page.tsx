@@ -33,8 +33,7 @@ export default function AuthenticationPage() {
                 tagline="How It Works"
                 heading={
                   <>
-                    The fastest way to
-                    <br />
+                    The fastest way to                    
                     authenticate your customers
                   </>
                 }

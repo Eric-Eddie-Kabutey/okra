@@ -1,8 +1,9 @@
 // components/site-footer.tsx
 import Link from 'next/link';
-import { OkraLogo, SocialIcons } from '@/components/ui/icons';
+import { SocialIcons } from '@/components/ui/icons';
 import { navLinks } from '@/lib/data';
 import { NavLink } from '@/lib/types';
+import Image from 'next/image';
                    
 
 // Helper component for rendering a single column of links
@@ -31,14 +32,14 @@ export function SiteFooter() {
 
   return (
     <footer className="bg-white border-t">
-      <div className="container max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div className="container max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         {/* --- Top Footer --- */}
         <div className="flex flex-col lg:flex-row gap-12">
           
           {/* 1. Social Links Section */}
           <div className="lg:flex-1 lg:pr-12">
             <Link href="/" className="inline-block mb-6">
-              <OkraLogo />
+              <Image src="/assets/logo/logo.svg" alt="site logo" width={100} height={100} className="w-22 h-22 md:w-24 md:h-24 lg:w-28 lg:h-28" />
             </Link>
             <div className="flex items-center space-x-5">
               <Link href="#" aria-label="Twitter"><SocialIcons.Twitter className="h-5 w-5 text-gray-500 hover:text-gray-900" /></Link>
