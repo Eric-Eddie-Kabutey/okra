@@ -51,7 +51,7 @@ export function SiteFooter() {
 
           {/* 2. Main Footer Content (Sitemap) */}
           <div className="lg:flex-[3]">
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-8 lg:gap-32">
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-8 ">
               
               {/* Products Column (spans 2 cols on tablet, 1 on laptop) */}
               <div className="sm:col-span-1 lg:col-span-1">
