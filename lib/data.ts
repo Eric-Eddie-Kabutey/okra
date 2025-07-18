@@ -346,23 +346,23 @@ export const navLinks: NavLink[] = [
     sublinks: [
       { 
         title: "Careers", 
-        url: "/company/careers",         
+        url: "/careers",         
       },
       { 
         title: "Customers", 
-        url: "/company/customers",         
+        url: "/customers",         
       },
       { 
         title: "For consumers", 
-        url: "/company/for-consumers",         
+        url: "/for-consumers",         
       },
       { 
         title: "Contact us", 
-        url: "/company/contact-us",         
+        url: "/contact-us",         
       },
       { 
         title: "Blog", 
-        url: "/company/blog",         
+        url: "/blog",         
       }
     ],
   },
