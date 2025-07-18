@@ -84,7 +84,7 @@ export const NAVIGATION_DATA: NavCategory[] = [
       {
         label: 'Remittance',
         description: 'Make payment with ease',
-        href: '/products/remittance',
+        href: '/use-cases/remittance',
         icon: "/assets/icons/remittance.svg"
       },
       {
